@@ -12,11 +12,10 @@ interface CurrencyContextType {
 
 const CurrencyContext = createContext<CurrencyContextType | undefined>(undefined);
 
-// Exchange rates as of December 16, 2025
 const EXCHANGE_RATES: Record<Currency, number> = {
   HUF: 1,
-  USD: 360,   // 1 USD = 360 HUF
-  EUR: 400,   // 1 EUR = 400 HUF
+  USD: 360,
+  EUR: 400,
 };
 
 const CURRENCY_SYMBOLS: Record<Currency, string> = {
